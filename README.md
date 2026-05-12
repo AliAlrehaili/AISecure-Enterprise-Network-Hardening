@@ -124,8 +124,8 @@ ip dhcp snooping trust
 |---|---|---|---|---|
 | 1 | IT → Server | 192.168.10.x | 192.168.50.x | ✅[View Proof](./Screenshots/03_IT_to_Server_Success.png) |
 | 2 | Finance → HR | 192.168.20.x | 192.168.30.x |❌[View Proof](./Screenshots/04_Finance_to_HR_Blocked.png) |
-| 3 | Finance → Server | 192.168.20.x | 192.168.50.x | ❌ BLOCKED |
-| 4 | HR → Server | 192.168.30.x | 192.168.50.x | ❌ BLOCKED |
+| 3 | Finance → Server | 192.168.20.x | 192.168.50.x | ❌[View Proof](./Screenshots/16_Finance_to_Server.png) |
+| 4 | HR → Server | 192.168.30.x | 192.168.50.x | ❌[View Proof](./Screenshots/17_HR_to_Server.png)|
 | 5 | Operations → Server | 192.168.40.x | 192.168.50.x | ❌[View Proof](./Screenshots/05_Ops_to_Server_Blocked.png) |
 | 6 | Any PC → Internet | Any VLAN | 8.8.8.8 | ✅[View Proof](./Screenshots/06_Internet_Access_Nat.png)|
 | 7 | Telnet to any device | Any | Any device | ❌[View Proof](./Screenshots/07_Telnet_Access_Refused.png) |
